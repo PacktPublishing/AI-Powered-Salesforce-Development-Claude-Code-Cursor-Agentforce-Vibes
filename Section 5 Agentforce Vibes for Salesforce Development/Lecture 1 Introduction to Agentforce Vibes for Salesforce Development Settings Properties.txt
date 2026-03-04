@@ -1,0 +1,4 @@
+ "salesforce.einsteinForDevelopers.enableDebugLogging": true,
+"salesforce.einsteinForDevelopers.advanced": {
+    "enableAgenticChat": true
+}

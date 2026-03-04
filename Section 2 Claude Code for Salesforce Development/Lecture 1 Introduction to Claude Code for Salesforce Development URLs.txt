@@ -1,0 +1,4 @@
+Claude : https://claude.ai/
+VS Code: https://code.visualstudio.com/download
+CLI : https://developer.salesforce.com/tools/salesforcecli
+Claude code Docs : https://code.claude.com/docs/en/overview

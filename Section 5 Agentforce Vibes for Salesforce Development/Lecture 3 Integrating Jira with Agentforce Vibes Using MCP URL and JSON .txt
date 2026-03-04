@@ -1,0 +1,26 @@
+
+GitHub repo https://github.com/sooperset/mcp-atlassian
+
+Docker download https://docs.docker.com/desktop/setup/install/windows-install/
+
+
+JSON for Jira
+
+"mcp-atlassian": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e", "JIRA_URL=",
+        "-e", "JIRA_USERNAME=",
+        "-e", "JIRA_API_TOKEN=",
+        "ghcr.io/sooperset/mcp-atlassian:latest"
+      ],
+      "env": {
+        "JIRA_URL": "",
+        "JIRA_USERNAME": "",
+          "JIRA_API_TOKEN": ""
+        }
+    }
+
